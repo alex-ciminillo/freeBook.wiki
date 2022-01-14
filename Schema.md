@@ -48,6 +48,20 @@
 * `belongs_to author`
 * `belongs_to post`
 
+## `friends`
+| column name | data type | details                        |
+|-------------|:---------:|--------------------------------|
+| `id`                 |  integer  | not null, primary key          |
+| `second_user_id`     |  integer  | not null, indexed, foreign key |
+| `first_user_id`      |  integer  | not null, indexed, foreign key |
+| `created_at`         |  datetime | not null                       |
+| `updated_at`         |  datetime | not null                       |
+* `second_user_id` references `users`
+* `first_user_id` references `users`
+* index on `[:second_user_id, :first_user_id], unique: true`
+* index on `[:first_user_id, :second_user_id], unique: true`
+* `belongs_to user`
+
 
 
 
