@@ -14,6 +14,8 @@
 | `birthday`        |  datetime | not null                  |
 | `phone_number`    |   string  |                           |
 * index on `email, unique: true`
+* index on `first_name`
+* index on `last_name`
 * index on `session_token, unique: true`
 * `has_many posts`
 * `has_many comments`
