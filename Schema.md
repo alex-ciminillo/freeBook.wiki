@@ -11,7 +11,7 @@
 | `updated_at`      |  datetime | not null                  |
 | `first_name`      |   string  | not null                  |
 | `last_name`       |   string  | not null                  |
-| `birthday`        |   string  | not null                  |
+| `birthday`        |  datetime | not null                  |
 | `phone_number`    |   string  |                           |
 * index on `email, unique: true`
 * index on `session_token, unique: true`
