@@ -3,8 +3,9 @@
 * `GET /` - `StaticPagesController#root`
 ## API Endpoints
 ### `users`
-* `GET /api/users` - returns the user information of displayed posts and for the User Search feature
-* `POST` /api/users - sign up
+* `GET /api/users/:id` - returns the user information of displayed posts and for the User Search feature
+* `GET /api/users/:id` - edit user info
+* `POST /api/users` - sign up
 ### `session`
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
