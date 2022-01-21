@@ -1,4 +1,4 @@
-Welcome to the freeBook wiki!
+Welcome to the [freeBook](#) wiki! You can visit the [live site here!](#)
 
 * [MVP List](https://github.com/alex-ciminillo/freeBook/wiki/MVP-List)
 * [Schema](https://github.com/alex-ciminillo/freeBook/wiki/Schema)
