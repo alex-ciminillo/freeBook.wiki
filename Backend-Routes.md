@@ -3,8 +3,9 @@
 * `GET /` - `StaticPagesController#root`
 ## API Endpoints
 ### `users`
-* `GET /api/users/:id` - edit user info
+* `GET /api/users/:id` - get user info
 * `POST /api/users` - sign up
+* `PATCH /api/users` - edit user info
 ### `session`
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
